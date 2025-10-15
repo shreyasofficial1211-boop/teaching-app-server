@@ -1,0 +1,18 @@
+# Flutter
+build/
+.dart_tool/
+.packages
+.pub-cache/
+pubspec.lock
+
+# Flutter env
+.env
+
+# Server
+server/node_modules/
+server/.env
+
+# Misc
+.DS_Store
+.idea/
+*.log
